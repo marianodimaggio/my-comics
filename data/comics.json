@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "total": 481,
  "colecciones": 41,
  "items": [
@@ -5264,7 +5264,7 @@
    "envio": null,
    "fecha_verificacion": "2026-10-01",
    "tipo_enlace": "especifico",
-   "estado": "encontrado",
+   "estado": "comprado",
    "observaciones": null,
    "historial": [
     "2026-10-01: editado desde el catalogo (editorial, idioma)",
@@ -5275,7 +5275,8 @@
     "2026-10-01: editado desde el catalogo (precio, moneda, precio_origen, moneda_origen, precio_transferencia, envio, stock, condicion, fecha_verificacion)",
     "2026-10-01: editado desde el catalogo (opciones)",
     "2026-10-01: editado desde el catalogo (cover_url)",
-    "2026-10-01: editado desde el catalogo (cover_url)"
+    "2026-10-01: editado desde el catalogo (cover_url)",
+    "2026-12-01: editado desde el catalogo (estado, estado_previo, comprado_el)"
    ],
    "idioma": "Ingles (Estados Unidos)",
    "isbn": "9781534332478",
@@ -5312,7 +5313,9 @@
    ],
    "moneda": "ARS",
    "precio_origen": 10.53,
-   "moneda_origen": "USD"
+   "moneda_origen": "USD",
+   "estado_previo": "encontrado",
+   "comprado_el": "2026-12-01"
   },
   {
    "id": "lightfall-2",

@@ -1,9 +1,8 @@
 {
- "corrida": "2026-12-08",
+ "corrida": "2026-12-15",
  "resumen": {
-  "sin_cambios": 13,
+  "sin_cambios": 15,
   "caido": 1,
-  "actualizado": 2,
   "omitido": 4,
   "error": 7
  },
@@ -40,8 +39,8 @@
   },
   {
    "item": "el-nombre-de-la-rosa-2",
-   "estado": "actualizado",
-   "detalle": "precio ARS 47999 → ARS 50999.0"
+   "estado": "sin_cambios",
+   "detalle": "todo igual"
   },
   {
    "item": "fabulas-edicion-de-lujo-16",
@@ -115,8 +114,8 @@
   },
   {
    "item": "buscado-la-carrereta-1",
-   "estado": "actualizado",
-   "detalle": "BAJO 10%, precio ARS 31000 → ARS 28000.0"
+   "estado": "sin_cambios",
+   "detalle": "todo igual"
   },
   {
    "item": "buscado-bajo-los-arboles-donde-nadie-te-ve-1",

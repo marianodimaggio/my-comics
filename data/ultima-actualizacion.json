@@ -1,7 +1,8 @@
 {
- "corrida": "2026-12-15",
+ "corrida": "2026-12-21",
  "resumen": {
-  "sin_cambios": 15,
+  "sin_cambios": 14,
+  "actualizado": 1,
   "caido": 1,
   "omitido": 4,
   "error": 7
@@ -29,8 +30,8 @@
   },
   {
    "item": "dora-6",
-   "estado": "sin_cambios",
-   "detalle": "todo igual"
+   "estado": "actualizado",
+   "detalle": "stock → 1 unidades"
   },
   {
    "item": "dora-7",

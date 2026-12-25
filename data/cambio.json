@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-25",
  "fuente": "dolarapi.com",
  "EUR": {
   "valor": 1748.83,
   "nombre": "Euro",
-  "actualizado": "2026-12-24T14:58:00.000Z"
+  "actualizado": "2026-12-25T14:58:00.000Z"
  },
  "USD": {
   "valor": 2151.5,

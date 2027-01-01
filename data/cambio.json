@@ -1,19 +1,19 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "fuente": "dolarapi.com",
  "EUR": {
   "valor": 1730.73,
   "nombre": "Euro",
-  "actualizado": "2026-12-31T18:58:00.000Z"
+  "actualizado": "2027-01-01T18:58:00.000Z"
  },
  "USD": {
   "valor": 2151.5,
   "nombre": "Tarjeta",
-  "actualizado": "2026-12-30T19:05:00.000Z"
+  "actualizado": "2026-12-30T21:55:00.000Z"
  },
  "USD_oficial": {
   "valor": 1655.0,
   "nombre": "Oficial",
-  "actualizado": "2026-12-30T19:05:00.000Z"
+  "actualizado": "2026-12-30T21:55:00.000Z"
  }
 }
